@@ -21,7 +21,7 @@ My focus is on **automation, observability, and scalable system design** — com
 - Minimalism, open-source tooling, and continuous learning  
 
 ### 📬 Get in touch
-[LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/uladzislauvauchok) | [Telegram](https://t.me/)
+[LinkedIn](https://www.linkedin.com/in/vlad-volchyok-757154165/) | [Telegram](https://t.me/valdisd)
 
 ---
 
