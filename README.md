@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-## 🧠 Uladzislau Vauchok
+### I'm Uladzislau Vauchok
 
 **DevOps Engineer • AI Systems Architect • Open-Source Enthusiast**
 
