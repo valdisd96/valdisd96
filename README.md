@@ -4,29 +4,15 @@
 
 **DevOps Engineer • AI Systems Architect • Open-Source Enthusiast**
 
-I build **autonomous and intelligent infrastructure** — from self-healing Kubernetes clusters and AI-driven DevOps pipelines to smart IoT systems powered by Raspberry Pi.
-
-My focus is on **automation, observability, and scalable system design** — combining **Kubernetes, Terraform, Jenkins, Helm, AWS, and Python** to deliver reproducible and resilient environments.
-
-### 🚀 What I’m working on
-- 🤖 AI-powered DevOps agents that plan, reason, and act
-- ☁️ Kubernetes automation for scalable distributed systems  
-- 📊 Observability pipelines (Prometheus, ClickHouse, Grafana)
-- 🧩 Modular data & event processing (Kafka, Redis, Postgres)
+My focus is on **automation, observability, and scalable system design**
 
 ### 💡 Interests
-- AI × Infrastructure — making systems that *think and react*  
-- RAG pipelines, LangChain, and autonomous orchestration  
+- AI × Infrastructure — making systems that *think and react*
+- AI Coding, AI Coding best practies and automation things
+- RAG pipelines, LangChain, and autonomous orchestration
+- Machine Learning and MLOps things
 - Raspberry Pi projects and smart environment control  
-- Minimalism, open-source tooling, and continuous learning  
+- Minimalism, open-source tooling, and continuous learning
 
 ### 📬 Get in touch
-[LinkedIn](https://www.linkedin.com/in/vlad-volchyok-757154165/) | [Telegram](https://t.me/valdisd)
-
----
-
-## 🔧 Tech Stack
-`Kubernetes` · `Helm` · `Terraform` · `AWS` · `CI/CD` . `Kafka`
-`Python` · `FastAPI` · `LangChain` · `Prometheus` · `ClickHouse` · `Redis`
-
----
+[LinkedIn](https://www.linkedin.com/in/vlad-volchyok-757154165/) | [Telegram](https://t.me/valdisd) | [X](https://x.com/uvauchok)
