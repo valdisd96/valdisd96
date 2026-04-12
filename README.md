@@ -2,14 +2,13 @@
 
 ### I'm Uladzislau Vauchok
 
-**DevOps Engineer • AI Systems Architect • Open-Source Enthusiast**
+**DevOps Engineer • AI Engineer • Open-Source Enthusiast**
 
 My focus is on **automation, observability, and scalable system design**
 
 ### 💡 Interests
 - AI × Infrastructure — making systems that *think and react*
 - AI Coding, AI Coding best practies and automation things
-- RAG pipelines, LangChain, and autonomous orchestration
 - Machine Learning and MLOps things
 - Raspberry Pi projects and smart environment control  
 - Minimalism, open-source tooling, and continuous learning
