@@ -1,10 +1,8 @@
-## Hi there 👋
+### I'm Vlad
 
-### I'm Uladzislau Vauchok
+**DevOps/SRE Engineer • AI Researcher **
 
-**DevOps Engineer • AI Engineer • Open-Source Enthusiast**
-
-My focus is on **automation, observability, and scalable system design**
+My focus is on **Building reliable AI managed infrastructures**
 
 ### 💡 Interests
 - AI × Infrastructure — making systems that *think and react*
