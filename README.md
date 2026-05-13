@@ -1,6 +1,6 @@
 ### I'm Vlad
 
-**DevOps/SRE Engineer • AI Researcher **
+DevOps/SRE Engineer • AI Researcher
 
 My focus is on **Building reliable AI managed infrastructures**
 
